@@ -1,0 +1,19 @@
+index.html
+  s_02081be47f4823::t_375d4dd7fdea14 1-388
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "462769f83822a3f2c9aa64333d0e441c1e828034",
+  "prompts": {},
+  "sessions": {
+    "s_02081be47f4823": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e3616d09-d768-42a7-9d55-23f6ae5979cb",
+        "model": "auto-smart"
+      },
+      "human_author": "anupku3_cisco <anupku3@cisco.com>"
+    }
+  }
+}
