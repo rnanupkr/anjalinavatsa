@@ -4,42 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Anjalina Vatsa | Fashion, Creativity &amp; Lifestyle</title>
-  <meta name="description" content="The official world of Anjalina Vatsa — designer fashion, modelling, entertainment, creative direction and books." />
-  <meta name="theme-color" content="#11100e" />
+  <meta name="description" content="The official world of Anjalina Vatsa — author, creative director, fashion entrepreneur, model and actor. Designer fashion, productions, modelling academy and books." />
+  <meta name="theme-color" content="#0f0e0c" />
   <meta property="og:title" content="Anjalina Vatsa | Fashion, Creativity & Lifestyle" />
   <meta property="og:description" content="Designer collections, productions, modelling academy and books — the official world of Anjalina Vatsa." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/av-logo.jpg" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 
-  <!-- ============ NAVIGATION ============ -->
+  <!-- ============ HEADER ============ -->
   <header class="site-header" id="siteHeader">
     <div class="nav">
-      <a class="brandmark" href="#home" aria-label="Anjalina Vatsa — home">
-        <img src="assets/logo-gold.png" alt="Anjalina Vatsa logo" width="52" height="52" data-ph="AV" />
+      <a class="brandmark" href="index.html" aria-label="Anjalina Vatsa — home">
+        <img src="assets/av-logo-sm.jpg" alt="Anjalina Vatsa emblem" width="50" height="50" />
         <span class="brandname">ANJALINA VATSA<small>THE OFFICIAL WORLD</small></span>
       </a>
       <nav id="mainNav" aria-label="Main">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#ventures">Ventures</a>
-        <a href="#shop">Fashion Studio</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#books">Books</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="ventures.html">Ventures</a>
+        <a href="fashion-studio.html">Fashion Studio</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="books.html">Books</a>
+        <a href="contact.html">Contact</a>
       </nav>
       <div class="nav-actions">
         <button class="bag-btn" id="openBag" type="button" aria-label="Open enquiry bag">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
           <span>Bag</span><b id="bagCount">0</b>
         </button>
-        <a class="btn btn-gold btn-sm collab" href="#contact">Collaborate</a>
-        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <a class="btn btn-gold btn-sm collab" href="contact.html">Collaborate</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -48,206 +50,176 @@
 
   <main>
     <!-- ============ HERO ============ -->
-    <section class="hero" id="home">
+    <section class="hero">
       <div class="hero-inner">
         <p class="eyebrow reveal">Fashion · Entertainment · Creativity · Lifestyle</p>
         <h1 class="reveal">Style is an art.<br /><em>Identity is everything.</em></h1>
-        <p class="hero-copy reveal">Welcome to the world of Anjalina Vatsa — a creative universe bringing together fashion, modelling, entertainment, storytelling and inspired ideas.</p>
+        <p class="hero-copy reveal">Step into the world of Anjalina Vatsa — where couture meets storytelling, the runway meets the written word, and every creation begins with one belief: you deserve to be seen exactly as you are.</p>
         <div class="actions reveal">
-          <a class="btn btn-gold" href="#ventures">Explore the World</a>
-          <a class="btn btn-line" href="#shop">Discover Collections</a>
+          <a class="btn btn-gold" href="about.html">Enter Her World</a>
+          <a class="btn btn-line" href="fashion-studio.html">Shop the Studio</a>
+        </div>
+        <div class="hero-meta reveal">
+          <div><b>The Author</b>Books &amp; ideas</div>
+          <div><b>The Muse</b>Model &amp; actor</div>
+          <div><b>The Maker</b>Fashion &amp; ventures</div>
         </div>
       </div>
-      <a class="scroll-cue" href="#about" aria-label="Scroll down"><span></span></a>
+      <a class="scroll-cue" href="#intro" aria-label="Scroll down"><span></span></a>
     </section>
 
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i>
-        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i>
-        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i>
-        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i>
+        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i><span>Crafted in Mumbai</span><i>✦</i>
+        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i><span>Crafted in Mumbai</span><i>✦</i>
+        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i><span>Crafted in Mumbai</span><i>✦</i>
+        <span>A World of Style</span><i>✦</i><span>A Voice of Creativity</span><i>✦</i><span>A Story of Ambition</span><i>✦</i><span>Crafted in Mumbai</span><i>✦</i>
       </div>
     </div>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="about" id="about">
-      <div class="wrap about-grid">
-        <div class="portrait-frame reveal">
-          <img class="portrait" src="assets/about-portrait.jpg" alt="Anjalina Vatsa — portrait" width="800" height="1000" loading="lazy" data-ph="Anjalina Vatsa" />
+    <!-- ============ INTRO ============ -->
+    <section class="bg-1" id="intro">
+      <div class="wrap split">
+        <div class="frame reveal">
+          <img src="assets/about-portrait.jpg" alt="Anjalina Vatsa — portrait" width="800" height="1000" loading="lazy" data-ph="Anjalina Vatsa" />
         </div>
-        <div class="about-copy reveal">
-          <p class="eyebrow dark">The woman behind the vision</p>
-          <h2>Meet Anjalina Vatsa</h2>
-          <p>An author, creative director, fashion entrepreneur, model and actor, Anjalina Vatsa brings together a passion for expression and a drive to build meaningful creative ventures.</p>
-          <p>From fashion and runway concepts to books, media and new business ideas, her work is guided by imagination, individuality and the belief that every story deserves its own stage.</p>
+        <div class="split-copy reveal">
+          <p class="eyebrow">01 / The Muse &amp; The Maker</p>
+          <h2>A name that became <em>a world.</em></h2>
+          <p>Some people follow trends. Anjalina Vatsa writes her own chapters. Author, creative director, fashion entrepreneur, model and actor — she moves between disciplines the way a designer moves between fabrics: instinctively, fearlessly and always with intent.</p>
+          <p>Her universe is built on a simple idea — that style is not only what you wear, but how you tell your story. Every collection, every frame and every page carries that conviction.</p>
           <div class="signature">Anjalina Vatsa</div>
-          <ul class="roles" aria-label="Roles">
-            <li>Author</li><li>Creative Director</li><li>Fashion Entrepreneur</li><li>Model</li><li>Actor</li>
-          </ul>
-          <a class="textlink" href="#contact">Connect for collaborations →</a>
+          <a class="textlink" href="about.html">Read her story <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
     <!-- ============ VENTURES ============ -->
-    <section class="ventures" id="ventures">
+    <section class="bg-glow">
       <div class="wrap">
         <div class="head reveal">
-          <p class="eyebrow">One identity. Many expressions.</p>
-          <h2>Explore the Ventures</h2>
-          <p>A connected portfolio of brands and creative initiatives, each with its own purpose and personality.</p>
+          <p class="eyebrow">02 / Ventures</p>
+          <h2>One identity. <em>Many expressions.</em></h2>
+          <p>Three houses, one heartbeat — a connected family of brands and creative initiatives, each with its own purpose and personality.</p>
         </div>
-        <div class="venture-grid">
-          <article class="venture reveal">
-            <div class="venture-logo"><img src="assets/logo-gold.png" alt="Anjalina Vatsa Fashion Studio logo" width="90" height="90" loading="lazy" data-ph="AV" /></div>
-            <small>01 / Fashion</small>
+        <div class="grid-3">
+          <article class="panel reveal">
+            <div class="panel-logo"><img class="emblem" src="assets/av-logo-sm.jpg" alt="Anjalina Vatsa Fashion Studio emblem" width="150" height="150" loading="lazy" /></div>
+            <p class="eyebrow">01 / Fashion</p>
             <h3>Anjalina Vatsa Fashion Studio</h3>
             <p>Designer collections, apparel, luxury perfumes and accessories, curated for a distinctive lifestyle.</p>
-            <a class="textlink" href="#shop">Explore the studio →</a>
+            <a class="textlink" href="fashion-studio.html">Explore the studio <span aria-hidden="true">→</span></a>
           </article>
-          <article class="venture reveal">
-            <div class="venture-logo"><img src="assets/logo-gold.png" alt="Anjalina Vatsa Productions logo" width="90" height="90" loading="lazy" data-ph="AV" /></div>
-            <small>02 / Production</small>
+          <article class="panel reveal">
+            <div class="panel-logo"><img src="assets/logo-gold.png" alt="Anjalina Vatsa Productions logo" width="150" height="150" loading="lazy" /></div>
+            <p class="eyebrow">02 / Production</p>
             <h3>Anjalina Vatsa Productions</h3>
             <p>Modelling, acting, fashion productions, talent development, casting and creative collaborations.</p>
-            <a class="textlink" href="#portfolio">View portfolio →</a>
+            <a class="textlink" href="portfolio.html">View portfolio <span aria-hidden="true">→</span></a>
           </article>
-          <article class="venture reveal">
-            <div class="venture-logo monogram" aria-hidden="true"><span>MA</span></div>
-            <small>03 / Learning</small>
+          <article class="panel reveal">
+            <div class="panel-logo monogram" aria-hidden="true"><span>MA</span></div>
+            <p class="eyebrow">03 / Learning</p>
             <h3>Modelling Academy</h3>
             <p>A platform for aspiring models to develop confidence, runway presence and professional skills.</p>
-            <a class="textlink" href="#contact" data-interest="Modelling / Acting">Register interest →</a>
+            <a class="textlink" href="contact.html?interest=Modelling%20%2F%20Acting">Register interest <span aria-hidden="true">→</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ SHOP ============ -->
-    <section class="shop" id="shop">
+    <!-- ============ FEATURED EDIT ============ -->
+    <section class="bg-1">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="eyebrow">Anjalina Vatsa Fashion Studio</p>
-          <h2>Designer Collections</h2>
-          <p>Explore the occasionwear edit. Choose your size, add your selections to the enquiry bag and contact the studio directly on WhatsApp.</p>
-        </div>
-
-        <div class="shop-bar reveal">
-          <div class="filters" role="tablist" aria-label="Filter products">
-            <button class="filter active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter" type="button" data-filter="designer" role="tab" aria-selected="false">Designer</button>
-            <button class="filter" type="button" data-filter="apparel" role="tab" aria-selected="false">Party &amp; Ethnic</button>
+        <div class="head-row reveal">
+          <div class="head">
+            <p class="eyebrow">03 / The Edit</p>
+            <h2>The Occasion <em>Edit</em></h2>
+            <p>Statement pieces from the Fashion Studio — made for entrances, encores and evenings that deserve to be remembered.</p>
           </div>
-          <div class="shop-tools">
-            <input id="searchBox" type="search" placeholder="Search gowns, colours…" aria-label="Search products" />
-            <select id="sortBox" aria-label="Sort products">
-              <option value="featured">Featured</option>
-              <option value="low">Price: Low to High</option>
-              <option value="high">Price: High to Low</option>
-              <option value="name">Name A–Z</option>
-            </select>
-          </div>
+          <a class="textlink" href="fashion-studio.html">View all collections <span aria-hidden="true">→</span></a>
         </div>
-
-        <p class="result-count" id="resultCount" aria-live="polite"></p>
-        <div class="products" id="products"></div>
-        <p class="empty" id="emptyState" hidden>No products match your search. Try another colour or clear the filter.</p>
-
-        <div class="trust reveal">
-          <div><b>✦ Available</b><span>All listed products are available</span></div>
-          <div><b>✦ Sizes XS – XL</b><span>Choose your size on every piece</span></div>
-          <div><b>✦ WhatsApp ordering</b><span>Confirm details directly with the studio</span></div>
-        </div>
-        <p class="fineprint">All listed products are available. Sizes: XS · S · M · L · XL. Product accessories shown in photographs, where applicable, are not included unless specified. Final availability is reconfirmed at order confirmation.</p>
+        <div class="products" data-products data-ids="1,3,8,16"></div>
       </div>
     </section>
 
-    <!-- ============ PORTFOLIO ============ -->
-    <section class="portfolio" id="portfolio">
+    <!-- ============ PORTFOLIO TEASER ============ -->
+    <section class="bg-2">
       <div class="wrap">
-        <div class="head light reveal">
-          <p class="eyebrow">The visual story</p>
-          <h2>Portfolio &amp; Creative Direction</h2>
-          <p>Fashion, runway, editorial and on-camera work — a selection of creative spaces represented in the Anjalina Vatsa universe.</p>
+        <div class="head-row reveal">
+          <div class="head">
+            <p class="eyebrow">04 / Portfolio</p>
+            <h2>The Visual <em>Story</em></h2>
+            <p>Runway, editorial and on-camera moments — where every frame begins as an idea and ends as an identity.</p>
+          </div>
+          <a class="textlink" href="portfolio.html">Explore the portfolio <span aria-hidden="true">→</span></a>
         </div>
-        <div class="portfolio-grid">
-          <figure class="tile reveal"><img src="assets/portfolio-01.jpg" alt="Author and creative" loading="lazy" data-ph="Author & Creative" /><figcaption>Author &amp; Creative</figcaption></figure>
-          <figure class="tile reveal"><img src="assets/portfolio-02.jpg" alt="Editorial style" loading="lazy" data-ph="Editorial Style" /><figcaption>Editorial Style</figcaption></figure>
-          <figure class="tile reveal"><img src="assets/portfolio-03.jpg" alt="Professional presence" loading="lazy" data-ph="Professional Presence" /><figcaption>Professional Presence</figcaption></figure>
-          <figure class="tile reveal"><img src="assets/portfolio-04.jpg" alt="Fashion direction" loading="lazy" data-ph="Fashion Direction" /><figcaption>Fashion Direction</figcaption></figure>
-          <figure class="tile reveal"><img src="assets/portfolio-05.jpg" alt="Brand collaborations" loading="lazy" data-ph="Brand Collaborations" /><figcaption>Brand Collaborations</figcaption></figure>
+        <div class="gallery">
+          <figure class="tile tall reveal"><img src="assets/portfolio-01.jpg" alt="Author and creative" loading="lazy" data-ph="Author & Creative" /><figcaption><small>Creative</small>Author &amp; Creative</figcaption></figure>
+          <figure class="tile reveal"><img src="assets/portfolio-02.jpg" alt="Editorial style" loading="lazy" data-ph="Editorial Style" /><figcaption><small>Editorial</small>Editorial Style</figcaption></figure>
+          <figure class="tile reveal"><img src="assets/portfolio-03.jpg" alt="Professional presence" loading="lazy" data-ph="Professional Presence" /><figcaption><small>Campaign</small>Professional Presence</figcaption></figure>
+          <figure class="tile wide reveal"><img src="assets/portfolio-04.jpg" alt="Fashion direction" loading="lazy" data-ph="Fashion Direction" /><figcaption><small>Creative Direction</small>Fashion Direction</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- ============ BOOKS ============ -->
-    <section class="books" id="books">
+    <!-- ============ QUOTE ============ -->
+    <section class="quote-band">
+      <img class="emblem reveal" src="assets/av-logo-sm.jpg" alt="" width="76" height="76" loading="lazy" />
+      <blockquote class="reveal">Fashion is the first sentence of your story. <em>Make it unforgettable.</em></blockquote>
+      <cite class="reveal">The Anjalina Vatsa Philosophy</cite>
+    </section>
+
+    <!-- ============ BOOKS TEASER ============ -->
+    <section class="bg-1">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="eyebrow">Words, ideas &amp; stories</p>
-          <h2>Author &amp; Publications</h2>
-          <p>Stories that inform, celebrate people and preserve ideas.</p>
+        <div class="head-row reveal">
+          <div class="head">
+            <p class="eyebrow">05 / Books</p>
+            <h2>Words, Ideas <em>&amp; Stories</em></h2>
+            <p>Before the runway, there was the page — books that inform, celebrate remarkable lives and preserve ideas worth keeping.</p>
+          </div>
+          <a class="textlink" href="books.html">Discover the books <span aria-hidden="true">→</span></a>
         </div>
         <div class="book-grid">
-          <article class="bookcard reveal">
-            <div class="bookcover"><img src="assets/book-good-citizens.jpg" alt="Good Citizens — The Lost Art of Learning book cover" width="600" height="800" loading="lazy" data-ph="Good Citizens" /></div>
+          <a class="bookcard reveal" href="books.html#good-citizens">
+            <div class="bookcover"><img src="assets/book-good-citizens.jpg" alt="Good Citizens book cover" width="600" height="800" loading="lazy" data-ph="Good Citizens" /></div>
             <div class="bookinfo">
               <h3>Good Citizens</h3>
               <p><em>The Lost Art of Learning — Restoring Wisdom to Modern Education.</em></p>
               <div class="authorcredit">AUTHOR: ANJALINA VATSA (ANJALI)</div>
             </div>
-          </article>
-          <article class="bookcard reveal">
+          </a>
+          <a class="bookcard reveal" href="books.html#ped-ke-niche-aasmaan">
             <div class="bookcover"><img src="assets/book-ped-ke-niche-aasmaan.jpg" alt="पेड़ के नीचे आसमान book cover" width="600" height="800" loading="lazy" data-ph="पेड़ के नीचे आसमान" /></div>
             <div class="bookinfo">
               <h3>पेड़ के नीचे आसमान</h3>
-              <p>एक जीवन, अनेक संघर्ष; एक संकल्प, अनगिनत सेवाएँ — गोपाल कृष्ण भटनागर की अमर गाथा।</p>
+              <p>एक जीवन, अनेक संघर्ष; एक संकल्प, अनगिनत सेवाएँ।</p>
               <div class="authorcredit">AUTHOR: ANJALINA VATSA (ANJALI)</div>
             </div>
-          </article>
-          <article class="bookcard reveal">
-            <div class="bookcover"><img src="assets/book-fashion-ki-nai-soch.jpg" alt="फैशन की नई सोच: अभिषेक वशिष्ठ — The King of Concepts book cover" width="600" height="800" loading="lazy" data-ph="फैशन की नई सोच" /></div>
+          </a>
+          <a class="bookcard reveal" href="books.html#fashion-ki-nai-soch">
+            <div class="bookcover"><img src="assets/book-fashion-ki-nai-soch.jpg" alt="फैशन की नई सोच book cover" width="600" height="800" loading="lazy" data-ph="फैशन की नई सोच" /></div>
             <div class="bookinfo">
-              <h3>फैशन की नई सोच: अभिषेक वशिष्ठ</h3>
-              <p><em>The King of Concepts</em> — a biography celebrating a distinctive creative vision in fashion.</p>
+              <h3>फैशन की नई सोच</h3>
+              <p><em>Abhishek Vashisht — The King of Concepts.</em></p>
               <div class="authorcredit">AUTHOR: ANJALINA VATSA (ANJALI)</div>
             </div>
-          </article>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="contact" id="contact">
-      <div class="wrap contact-grid">
-        <div class="contact-copy reveal">
-          <p class="eyebrow">Let’s create something meaningful</p>
-          <h2>Connect with<br /><em>Anjalina Vatsa.</em></h2>
-          <p>For fashion orders, modelling and acting assignments, brand collaborations, event partnerships, media enquiries and professional engagements.</p>
-          <ul class="contact-list">
-            <li><span>WhatsApp / Phone</span><a href="https://wa.me/919136475015" target="_blank" rel="noopener">+91 91364 75015</a></li>
-            <li><span>Instagram</span><a href="https://www.instagram.com/anjalinavatsa/" target="_blank" rel="noopener">@anjalinavatsa</a></li>
-            <li><span>Location</span><b>Mumbai Metropolitan Region, India</b></li>
-          </ul>
+    <!-- ============ CTA ============ -->
+    <section class="cta-band">
+      <div class="wrap-narrow">
+        <p class="eyebrow reveal">06 / Collaborate</p>
+        <h2 class="reveal">Let’s create something <em>unforgettable.</em></h2>
+        <p class="reveal">Fashion orders, brand collaborations, modelling and acting assignments, events and media — every great project begins with a conversation.</p>
+        <div class="actions reveal">
+          <a class="btn btn-gold" href="contact.html">Start a Conversation</a>
+          <a class="btn btn-line" href="https://wa.me/919136475015" target="_blank" rel="noopener">WhatsApp the Studio</a>
         </div>
-        <form class="contactform reveal" id="contactForm" novalidate>
-          <input id="cName" name="name" placeholder="Your name" autocomplete="name" required />
-          <input id="cEmail" name="email" type="email" placeholder="Email address" autocomplete="email" />
-          <input id="cPhone" name="phone" type="tel" placeholder="Phone / WhatsApp number" autocomplete="tel" />
-          <select id="cInterest" name="interest">
-            <option value="">I am interested in...</option>
-            <option>Fashion / Product Order</option>
-            <option>Brand Collaboration</option>
-            <option>Modelling / Acting</option>
-            <option>Fashion Show / Event</option>
-            <option>Media / Production</option>
-            <option>Books / Writing</option>
-            <option>Other Enquiry</option>
-          </select>
-          <textarea id="cMessage" name="message" placeholder="Tell us a little about your enquiry..." required></textarea>
-          <button class="btn btn-gold" type="submit">Send Enquiry on WhatsApp</button>
-        </form>
       </div>
     </section>
   </main>
@@ -256,66 +228,32 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="assets/logo-gold.png" alt="Anjalina Vatsa" width="84" height="84" loading="lazy" data-ph="AV" />
+        <img class="emblem" src="assets/av-logo-sm.jpg" alt="Anjalina Vatsa emblem" width="96" height="96" loading="lazy" />
         <p>Style is an art. Identity is everything.</p>
       </div>
-      <div class="footer-links">
-        <a href="#about">About</a><a href="#ventures">Ventures</a><a href="#shop">Fashion Studio</a>
-        <a href="#portfolio">Portfolio</a><a href="#books">Books</a><a href="#contact">Contact</a>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="ventures.html">Ventures</a><a href="fashion-studio.html">Fashion Studio</a></div>
       </div>
-      <div class="footer-links">
-        <a href="https://wa.me/919136475015" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="https://www.instagram.com/anjalinavatsa/" target="_blank" rel="noopener">Instagram</a>
-        <a href="#top" id="toTop">Back to top ↑</a>
+      <div class="footer-col">
+        <h4>Discover</h4>
+        <div class="footer-links"><a href="portfolio.html">Portfolio</a><a href="books.html">Books</a><a href="contact.html">Contact</a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <div class="footer-links">
+          <a href="https://wa.me/919136475015" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.instagram.com/anjalinavatsa/" target="_blank" rel="noopener">Instagram</a>
+          <a href="#top" id="toTop">Back to top ↑</a>
+        </div>
       </div>
     </div>
     <div class="copyright">© <span id="year"></span> ANJALINA VATSA. ALL RIGHTS RESERVED. &nbsp;·&nbsp; FASHION · ENTERTAINMENT · CREATIVITY · LIFESTYLE</div>
   </footer>
 
-  <!-- Floating WhatsApp -->
   <a class="wa-float" href="https://wa.me/919136475015" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8.5c0 3.5 3 6.500 6.500 6.500l1-1.500-2-1-.9.900a4 4 0 0 1-2-2l.9-.9-1-2L9 8.500Z"/></svg>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.9.9a4 4 0 0 1-2-2l.9-.9-1-2L9 8.5Z"/></svg>
   </a>
-
-  <!-- ============ ENQUIRY BAG DRAWER ============ -->
-  <div class="overlay" id="overlay" hidden></div>
-  <aside class="drawer" id="drawer" aria-label="Your enquiry bag" aria-hidden="true">
-    <div class="drawer-head">
-      <h3>Your Enquiry Bag</h3>
-      <button type="button" class="icon-btn" id="closeBag" aria-label="Close bag">×</button>
-    </div>
-    <p class="drawer-note">Your selected items and sizes will be sent to the studio. The studio will confirm your order and delivery details on WhatsApp.</p>
-    <div class="drawer-items" id="cartItems"></div>
-    <div class="drawer-foot" id="drawerFoot">
-      <div class="total-row"><span>Estimated total</span><b id="cartTotal">₹0</b></div>
-      <input id="bagName" type="text" placeholder="Your name (optional)" autocomplete="name" />
-      <input id="bagCity" type="text" placeholder="Delivery city / pincode (optional)" />
-      <button type="button" class="btn btn-gold btn-block" id="checkout">Continue on WhatsApp</button>
-      <button type="button" class="textlink clear-btn" id="clearBag">Clear bag</button>
-    </div>
-  </aside>
-
-  <!-- ============ QUICK VIEW MODAL ============ -->
-  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qvName" hidden>
-    <div class="modal-box">
-      <button type="button" class="icon-btn modal-close" id="closeModal" aria-label="Close">×</button>
-      <div class="modal-img" id="qvImg"></div>
-      <div class="modal-info">
-        <small id="qvCat"></small>
-        <h3 id="qvName"></h3>
-        <div class="price" id="qvPrice"></div>
-        <div class="available">● Available</div>
-        <p class="qv-note">Occasionwear · Sizes XS – XL. Accessories shown in photographs are not included unless specified. Final availability is reconfirmed at order confirmation.</p>
-        <div class="sizes" id="qvSizes" role="group" aria-label="Choose size"></div>
-        <div class="cardbuttons">
-          <button type="button" id="qvAdd">Add to Bag</button>
-          <button type="button" class="secondary" id="qvEnquire">Enquire</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/products.js"></script>
   <script src="js/app.js"></script>

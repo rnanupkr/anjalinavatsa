@@ -1,17 +1,19 @@
 # Image guide
 
 Drop your photos into this folder using **exactly** these filenames (JPG).
-Any image that is missing automatically shows an elegant placeholder, so you can add them gradually.
+Any image that is missing automatically shows the AV emblem (`av-logo-sm.jpg`) as an elegant placeholder, so you can add them gradually.
 
 Tip: for fast loading, export product photos at about 900 × 1200 px (3:4 portrait) and keep each under ~300 KB.
 
 ## Brand
 | File | Used for |
 | --- | --- |
-| `logo-gold.png` | Header, ventures, footer (already added) |
+| `av-logo.jpg` | AV emblem, large — page heroes, Fashion Studio, ventures (already added) |
+| `av-logo-sm.jpg` | AV emblem, small — header, footer, cards and every image placeholder (already added) |
+| `logo-gold.png` | Anjalina Vatsa Productions logo (already added) |
 | `logo-black.png` | Spare dark-on-light logo (already added) |
-| `favicon.png` | Browser tab icon (already added) |
-| `about-portrait.jpg` | "Meet Anjalina Vatsa" portrait (4:5 portrait works best) |
+| `favicon.png`, `apple-touch-icon.png` | Browser tab / home-screen icon, made from the AV emblem (already added) |
+| `about-portrait.jpg` | Home and About portrait (4:5 portrait works best) |
 
 ## Designer collection (3:4 portrait)
 | File | Product | Price |
@@ -44,7 +46,12 @@ Tip: for fast loading, export product photos at about 900 × 1200 px (3:4 portra
 | `portfolio-02.jpg` | Editorial Style |
 | `portfolio-03.jpg` | Professional Presence |
 | `portfolio-04.jpg` | Fashion Direction |
-| `portfolio-05.jpg` | Brand Collaborations |
+| `portfolio-05.jpg` | Brand Collaborations (tall tile) |
+| `portfolio-06.jpg` | Runway Moments |
+| `portfolio-07.jpg` | Evening Couture |
+| `portfolio-08.jpg` | Behind the Scenes (wide tile) |
+
+Tiles 01–04 also appear on the Home page.
 
 ## Book covers (3:4 portrait)
 | File | Book |
