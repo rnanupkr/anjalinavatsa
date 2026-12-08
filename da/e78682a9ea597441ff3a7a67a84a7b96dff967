@@ -1,0 +1,43 @@
+ventures.html
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 6-10,12-13,15-30,34-91,259-260
+css/styles.css
+  s_2143601d0fd3c9::t_43fccdb15131e0 671-673
+books.html
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 6-10,12-13,15-30,34-156,296-297
+sitemap.xml
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 1-45
+fashion-studio.html
+  s_2143601d0fd3c9::t_d54f3557e4e364 6,16,25,55
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 7-10,12-13,15,17-24,26-30,34-54,56-91,233-234
+404.html
+  s_2143601d0fd3c9::t_43fccdb15131e0 1-98
+contact.html
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 6-10,12-13,15-30,34-94,280-281
+index.html
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 6,8-10,12-13,15-16,18-25,27-30,34-115,117-133,373-374
+  s_2143601d0fd3c9::t_d54f3557e4e364 7,17,26,116
+about.html
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 8-10,12-15,18-24,27-30,34-104,107-144,330-331
+  s_2143601d0fd3c9::t_d54f3557e4e364 6-7,16-17,25-26,105-106
+portfolio.html
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 8-10,12-13,15,18-24,27-30,34-54,57-91,289-290
+  s_2143601d0fd3c9::t_d54f3557e4e364 6-7,16-17,25-26,55-56
+robots.txt
+  s_2143601d0fd3c9::t_47ee40c2d8c01c 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dae78682a9ea597441ff3a7a67a84a7b96dff967",
+  "prompts": {},
+  "sessions": {
+    "s_2143601d0fd3c9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e7897d1e-a335-4599-b492-0d804c32fa97",
+        "model": "auto-smart"
+      },
+      "human_author": "anupku3_cisco <anupku3@cisco.com>"
+    }
+  }
+}
