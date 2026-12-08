@@ -668,3 +668,6 @@ section { padding: 120px 6%; position: relative; }
   .brandmark { gap: 10px; }
   .brandname { font-size: 15px; letter-spacing: 1.8px; }
 }
+
+/* 404 page */
+.page-404 .page-hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; }
