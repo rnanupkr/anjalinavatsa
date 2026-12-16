@@ -1,0 +1,21 @@
+google-site-verification.txt
+  s_2143601d0fd3c9::t_ac144b31ed4c56 1
+index.html
+  s_2143601d0fd3c9::t_bab26eb6d1c853 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dabf1cb10d9caef683a4f5e24d78d82c61244379",
+  "prompts": {},
+  "sessions": {
+    "s_2143601d0fd3c9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e7897d1e-a335-4599-b492-0d804c32fa97",
+        "model": "auto-smart"
+      },
+      "human_author": "anupku3_cisco <anupku3@cisco.com>"
+    }
+  }
+}
