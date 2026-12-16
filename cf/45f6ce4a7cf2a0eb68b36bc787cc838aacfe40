@@ -1,0 +1,21 @@
+index.html
+  s_f5a3ecd8c99b37::t_d84846d682f45f 65-81,91-113
+  s_f5a3ecd8c99b37::t_cba3b5068bd464 211,230-351
+  s_f5a3ecd8c99b37::t_16d213afe8a388 137-138,140-150,160-161,165-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cf45f6ce4a7cf2a0eb68b36bc787cc838aacfe40",
+  "prompts": {},
+  "sessions": {
+    "s_f5a3ecd8c99b37": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ed85f503-9949-41be-8fbe-de551dc6f576",
+        "model": "auto-smart"
+      },
+      "human_author": "anupku3_cisco <anupku3@cisco.com>"
+    }
+  }
+}
