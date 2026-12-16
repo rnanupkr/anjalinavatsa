@@ -1,0 +1,19 @@
+sitemap.xml
+  s_2143601d0fd3c9::t_36572dcf577367 3-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f59af95c83fcffdb173f8f6db46281a90b019f04",
+  "prompts": {},
+  "sessions": {
+    "s_2143601d0fd3c9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e7897d1e-a335-4599-b492-0d804c32fa97",
+        "model": "auto-smart"
+      },
+      "human_author": "anupku3_cisco <anupku3@cisco.com>"
+    }
+  }
+}
