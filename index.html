@@ -62,6 +62,23 @@
         "Actor"
       ],
       "description": "Author, creative director, fashion entrepreneur, model and actor from the Mumbai Metropolitan Region, India.",
+      "slogan": "Style is an art. Identity is everything.",
+      "mainEntityOfPage": {
+        "@id": "https://anjalinavatsa.com/#webpage"
+      },
+      "knowsAbout": [
+        "Fashion design",
+        "Creative direction",
+        "Modelling",
+        "Acting",
+        "Fashion production",
+        "Education",
+        "Biography writing"
+      ],
+      "knowsLanguage": [
+        "en",
+        "hi"
+      ],
       "homeLocation": {
         "@type": "Place",
         "name": "Mumbai Metropolitan Region, India"
@@ -71,7 +88,29 @@
       ],
       "worksFor": {
         "@id": "https://anjalinavatsa.com/#organization"
-      }
+      },
+      "owns": [
+        {
+          "@id": "https://anjalinavatsa.com/#fashion-studio"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/#productions"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/#modelling-academy"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://anjalinavatsa.com/books.html#good-citizens"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/books.html#ped-ke-niche-aasmaan"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/books.html#fashion-ki-nai-soch"
+        }
+      ]
     },
     {
       "@type": "Organization",
@@ -95,7 +134,20 @@
       "sameAs": [
         "https://www.instagram.com/anjalinavatsa/"
       ],
+      "slogan": "Style is an art. Identity is everything.",
+      "description": "A connected family of fashion, production and learning ventures founded by Anjalina Vatsa.",
       "areaServed": "IN",
+      "subOrganization": [
+        {
+          "@id": "https://anjalinavatsa.com/#fashion-studio"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/#productions"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/#modelling-academy"
+        }
+      ],
       "contactPoint": [
         {
           "@type": "ContactPoint",
@@ -105,9 +157,57 @@
             "English",
             "Hindi"
           ],
-          "areaServed": "IN"
+          "areaServed": "IN",
+          "url": "https://anjalinavatsa.com/contact.html"
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://anjalinavatsa.com/#fashion-studio",
+      "name": "Anjalina Vatsa Fashion Studio",
+      "url": "https://anjalinavatsa.com/fashion-studio.html",
+      "description": "Designer collections, apparel, luxury perfumes and accessories, curated for a distinctive lifestyle.",
+      "logo": "https://anjalinavatsa.com/assets/av-logo.jpg",
+      "parentOrganization": {
+        "@id": "https://anjalinavatsa.com/#organization"
+      },
+      "founder": {
+        "@id": "https://anjalinavatsa.com/#person"
+      },
+      "knowsAbout": [
+        "Designer fashion",
+        "Apparel",
+        "Perfumes",
+        "Accessories"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://anjalinavatsa.com/#productions",
+      "name": "Anjalina Vatsa Productions",
+      "url": "https://anjalinavatsa.com/portfolio.html",
+      "description": "Modelling, acting, fashion productions, talent development, casting and creative collaborations.",
+      "logo": "https://anjalinavatsa.com/assets/logo-gold.png",
+      "parentOrganization": {
+        "@id": "https://anjalinavatsa.com/#organization"
+      },
+      "founder": {
+        "@id": "https://anjalinavatsa.com/#person"
+      }
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://anjalinavatsa.com/#modelling-academy",
+      "name": "Modelling Academy",
+      "url": "https://anjalinavatsa.com/contact.html?interest=Modelling%20%2F%20Acting",
+      "description": "A platform for aspiring models to develop confidence, runway presence and professional skills.",
+      "parentOrganization": {
+        "@id": "https://anjalinavatsa.com/#organization"
+      },
+      "founder": {
+        "@id": "https://anjalinavatsa.com/#person"
+      }
     },
     {
       "@type": "WebPage",
@@ -127,7 +227,128 @@
       },
       "about": {
         "@id": "https://anjalinavatsa.com/#person"
-      }
+      },
+      "mainEntity": {
+        "@id": "https://anjalinavatsa.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://anjalinavatsa.com/#breadcrumb"
+      },
+      "hasPart": [
+        {
+          "@id": "https://anjalinavatsa.com/#navigation"
+        },
+        {
+          "@id": "https://anjalinavatsa.com/#books"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://anjalinavatsa.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://anjalinavatsa.com/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://anjalinavatsa.com/#navigation",
+      "name": "Main navigation",
+      "itemListElement": [
+        {
+          "@type": "SiteNavigationElement",
+          "position": 1,
+          "name": "About",
+          "url": "https://anjalinavatsa.com/about.html"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "position": 2,
+          "name": "Ventures",
+          "url": "https://anjalinavatsa.com/ventures.html"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "position": 3,
+          "name": "Fashion Studio",
+          "url": "https://anjalinavatsa.com/fashion-studio.html"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "position": 4,
+          "name": "Portfolio",
+          "url": "https://anjalinavatsa.com/portfolio.html"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "position": 5,
+          "name": "Books",
+          "url": "https://anjalinavatsa.com/books.html"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "position": 6,
+          "name": "Contact",
+          "url": "https://anjalinavatsa.com/contact.html"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://anjalinavatsa.com/#books",
+      "name": "Books by Anjalina Vatsa",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Book",
+            "@id": "https://anjalinavatsa.com/books.html#good-citizens",
+            "name": "Good Citizens: The Lost Art of Learning",
+            "url": "https://anjalinavatsa.com/books.html#good-citizens",
+            "image": "https://anjalinavatsa.com/assets/book-good-citizens.jpg",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://anjalinavatsa.com/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Book",
+            "@id": "https://anjalinavatsa.com/books.html#ped-ke-niche-aasmaan",
+            "name": "पेड़ के नीचे आसमान",
+            "url": "https://anjalinavatsa.com/books.html#ped-ke-niche-aasmaan",
+            "image": "https://anjalinavatsa.com/assets/book-ped-ke-niche-aasmaan.jpg",
+            "inLanguage": "hi",
+            "author": {
+              "@id": "https://anjalinavatsa.com/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Book",
+            "@id": "https://anjalinavatsa.com/books.html#fashion-ki-nai-soch",
+            "name": "फैशन की नई सोच: अभिषेक वशिष्ठ — The King of Concepts",
+            "url": "https://anjalinavatsa.com/books.html#fashion-ki-nai-soch",
+            "image": "https://anjalinavatsa.com/assets/book-fashion-ki-nai-soch.jpg",
+            "inLanguage": "hi",
+            "author": {
+              "@id": "https://anjalinavatsa.com/#person"
+            }
+          }
+        }
+      ]
     }
   ]
 }
