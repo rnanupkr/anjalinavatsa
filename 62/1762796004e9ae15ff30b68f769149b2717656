@@ -1,0 +1,33 @@
+ventures.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 98,103,129,237
+about.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 151,156,182,308
+contact.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 101,106,132,258
+books.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 163,168,194,274
+fashion-studio.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 98,103,129,211
+portfolio.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 98,103,129,267
+index.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 362,367,573
+404.html
+  s_f5a3ecd8c99b37::t_f5a979fdbc8966 20,25,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "621762796004e9ae15ff30b68f769149b2717656",
+  "prompts": {},
+  "sessions": {
+    "s_f5a3ecd8c99b37": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ed85f503-9949-41be-8fbe-de551dc6f576",
+        "model": "auto-smart"
+      },
+      "human_author": "Anup <rn.anupkr@gmail.com>"
+    }
+  }
+}
