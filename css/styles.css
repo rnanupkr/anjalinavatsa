@@ -199,6 +199,7 @@ section { padding: 120px 6%; position: relative; }
   letter-spacing: 2.4px;
   text-transform: uppercase;
   text-decoration: none;
+  white-space: nowrap;
   color: #e9e0d1;
   padding: 6px 0;
   transition: color 0.3s;
@@ -592,15 +593,14 @@ section { padding: 120px 6%; position: relative; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1180px) {
+/* The header now carries 8 links: tighten it on laptops, and switch to the menu button earlier */
+@media (max-width: 1500px) {
+  .nav-actions .collab { display: none; }
   #mainNav { gap: 18px; }
   #mainNav a { letter-spacing: 1.8px; }
-  .products { grid-template-columns: repeat(3, 1fr); }
-  .grid-4, .pillars { grid-template-columns: repeat(2, 1fr); }
 }
-@media (max-width: 1020px) {
+@media (max-width: 1340px) {
   .menu-btn { display: block; }
-  .nav-actions .collab { display: none; }
   #mainNav {
     position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; gap: 2px;
@@ -612,6 +612,12 @@ section { padding: 120px 6%; position: relative; }
   #mainNav.open { display: flex; }
   #mainNav a { padding: 13px 0; font-size: 12px; border-bottom: 1px solid rgba(201, 164, 93, 0.1); }
   #mainNav a::after { display: none; }
+}
+@media (max-width: 1180px) {
+  .products { grid-template-columns: repeat(3, 1fr); }
+  .grid-4, .pillars { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 1020px) {
   .split, .contact-grid, .venture-row, .book-row, .venture-row:nth-child(even), .book-row:nth-child(even), .page-hero .wrap { grid-template-columns: 1fr; gap: 60px; }
   .split.flip > :first-child, .venture-row:nth-child(even) > :first-child, .book-row:nth-child(even) > :first-child { order: 0; }
   .page-hero .emblem, .page-hero .hero-logo { justify-self: start; width: 200px; }
@@ -667,6 +673,69 @@ section { padding: 120px 6%; position: relative; }
   .nav { gap: 10px; }
   .brandmark { gap: 10px; }
   .brandname { font-size: 15px; letter-spacing: 1.8px; }
+}
+
+/* ---------- Fashion Q&A page ---------- */
+.qa-wrap { max-width: 920px; margin: 0 auto; position: relative; }
+.qa-intro { padding-bottom: 60px; }
+.qa-takeaways { border: 1px solid var(--hair-strong); background: linear-gradient(160deg, var(--panel-2), var(--panel)); padding: 52px 54px 44px; margin-bottom: 70px; }
+.qa-takeaways h2 { font-size: clamp(34px, 4vw, 52px); margin-bottom: 28px; }
+.qa-takeaways h2 em { font-style: italic; color: var(--gold-light); }
+.qa-takeaways ul { list-style: none; margin: 0 0 30px; padding: 0; }
+.qa-takeaways li { position: relative; padding: 0 0 16px 34px; font-size: 16px; line-height: 1.9; }
+.qa-takeaways li::before { content: "✦"; position: absolute; left: 0; top: 2px; color: var(--gold); font-size: 14px; }
+.qa-takeaways strong { color: var(--ivory); font-weight: 600; }
+.qa-byline { margin: 8px 0 0; padding-top: 22px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--muted); letter-spacing: 0.4px; }
+.qa-byline a { color: var(--gold-light); }
+.qa-toc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.qa-toc a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 20px 24px; border: 1px solid var(--hair); background: var(--panel); text-decoration: none; transition: transform 0.4s var(--ease), border-color 0.3s, background 0.3s; }
+.qa-toc a span { font: 400 24px/1.2 var(--serif); color: var(--ivory); }
+.qa-toc a small { flex-shrink: 0; font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-soft); }
+.qa-toc a:hover { transform: translateY(-3px); border-color: var(--hair-strong); background: var(--panel-2); }
+.qa-toc a:hover span { color: var(--gold-light); }
+
+.qa-section { padding: 100px 6% 50px; }
+.qa-section .head { margin-bottom: 26px; }
+.qa-section .head h2 { font-size: clamp(38px, 4.6vw, 60px); }
+.qa-item { position: relative; padding: 44px 0 40px; border-top: 1px solid var(--hair); scroll-margin-top: 100px; }
+.qa-item h3 { font-size: clamp(27px, 3vw, 38px); line-height: 1.15; margin-bottom: 20px; padding-right: 40px; }
+.qa-permalink { position: absolute; right: 0; top: 46px; color: var(--gold); text-decoration: none; font-size: 22px; opacity: 0; transition: opacity 0.3s; }
+.qa-item:hover .qa-permalink, .qa-permalink:focus-visible { opacity: 0.9; }
+.qa-answer p { font-size: 16px; line-height: 2; margin: 0 0 16px; max-width: 800px; }
+.qa-answer p.qa-lead { font-size: 18.5px; line-height: 1.85; color: var(--ivory); }
+.qa-answer a { color: var(--gold-light); text-decoration-color: var(--gold); text-underline-offset: 4px; }
+.qa-answer a:hover { color: #fff; }
+.qa-answer em { color: var(--gold-soft); }
+.qa-source { font-size: 12.5px !important; line-height: 1.6 !important; letter-spacing: 0.4px; color: var(--muted); margin-top: 4px !important; }
+.qa-source a { color: var(--gold-soft); }
+.qa-myth { display: flex; align-items: baseline; gap: 14px; margin: 0 0 16px; font: italic 400 21px/1.4 var(--serif); color: var(--muted); }
+.qa-myth s { text-decoration-color: var(--gold-deep); text-decoration-thickness: 1px; }
+.qa-myth span { flex-shrink: 0; font: 600 10px var(--sans); letter-spacing: 3px; text-transform: uppercase; padding: 5px 11px; background: linear-gradient(135deg, var(--gold-light), var(--gold-deep)); color: #1d160b; }
+.qa-item.is-myth .qa-answer::before { content: "The truth"; display: block; margin-bottom: 10px; font: 600 10.5px var(--sans); letter-spacing: 3.5px; text-transform: uppercase; color: var(--gold); }
+.qa-item.is-myth[lang="hi"] .qa-answer::before { content: "सच्चाई"; letter-spacing: 1px; }
+.quote-band.compact { padding: 90px 6%; }
+
+.qa-chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.qa-chips a { padding: 12px 22px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; letter-spacing: 0.6px; text-decoration: none; color: var(--text); background: var(--panel); transition: border-color 0.3s, color 0.3s, background 0.3s; }
+.qa-chips a:hover { border-color: var(--gold); color: var(--gold-light); background: var(--panel-2); }
+
+/* Hindi content: Cormorant has no Devanagari glyphs, so use Noto Sans Devanagari */
+[lang="hi"] h2, [lang="hi"] h3, [lang="hi"] p, [lang="hi"] .qa-myth, .qa-toc a[lang="hi"] span { font-family: "Noto Sans Devanagari", var(--sans); }
+[lang="hi"] h3 { font-weight: 500; line-height: 1.4; font-size: clamp(22px, 2.4vw, 30px); }
+[lang="hi"] .qa-answer p { line-height: 2.1; }
+.qa-section[lang="hi"] .head h2 { font-weight: 500; line-height: 1.3; }
+.qa-section[lang="hi"] .head h2 em { font-weight: 500; }
+
+@media (max-width: 760px) {
+  .qa-takeaways { padding: 36px 26px 30px; margin-bottom: 48px; }
+  .qa-toc { grid-template-columns: 1fr; }
+  .qa-section { padding: 70px 6% 30px; }
+  .qa-item { padding: 34px 0 30px; }
+  .qa-permalink { display: none; }
+  .qa-item h3 { padding-right: 0; }
+  .qa-answer p.qa-lead { font-size: 17px; }
+  .qa-myth { font-size: 18px; flex-direction: column; gap: 8px; }
+  .quote-band.compact { padding: 70px 6%; }
 }
 
 /* 404 page */

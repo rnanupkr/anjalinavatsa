@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /seo/
 
 Sitemap: https://anjalinavatsa.com/sitemap.xml
