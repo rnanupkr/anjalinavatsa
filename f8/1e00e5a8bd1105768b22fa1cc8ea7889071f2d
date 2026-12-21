@@ -1,0 +1,52 @@
+css/styles.css
+  s_1d4205926d5a1a::t_db577fc39cd838 202,596-598,602,615-620
+  s_1d4205926d5a1a::t_5e5f40f6c6ee20 678-740
+contact.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 34,112,263
+ventures.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 34,109,242
+sitemap.xml
+  s_1d4205926d5a1a::t_304122ba5ff3ed 6,34-36
+  s_1d4205926d5a1a::t_4d46afa54ac3a9 37-38
+index.html
+  s_1d4205926d5a1a::t_304122ba5ff3ed 296-301,557-590,594
+  s_1d4205926d5a1a::t_a1b257c6d808ec 35,379,618
+fashion-studio.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 34,109,216
+portfolio.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 34,109,272
+books.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 34,174,279
+404.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 13,31,78
+tools/build_fashion_qa.py
+  s_1d4205926d5a1a::t_4bb62c92807443 1-363
+tools/qa_content.py
+  s_1d4205926d5a1a::t_174f0f06acfe44 1-37,39-876
+  s_1d4205926d5a1a::t_6ab96dc60017af 38
+seo/keyword-research.md
+  s_1d4205926d5a1a::t_5f9b8755fcc55c 1-163
+robots.txt
+  s_1d4205926d5a1a::t_a806628be8cc7e 3-4
+about.html
+  s_1d4205926d5a1a::t_a1b257c6d808ec 34,162,313
+fashion-qa.html
+  s_1d4205926d5a1a::t_5e5f40f6c6ee20 1-6,8-16,18-28,30-75,77-1805
+  s_1d4205926d5a1a::t_6ab96dc60017af 7,17,29,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f81e00e5a8bd1105768b22fa1cc8ea7889071f2d",
+  "prompts": {},
+  "sessions": {
+    "s_1d4205926d5a1a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "271e5f5b-2009-4142-a9d0-39893ae25009",
+        "model": "auto-smart"
+      },
+      "human_author": "Anup <rn.anupkr@gmail.com>"
+    }
+  }
+}
