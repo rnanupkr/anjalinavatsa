@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add("js")</script>
   <meta name="google-site-verification" content="7I4BOVHKS949l9IvdoBqAFGUEHtuD-IVFbsMTTF8oic" />
   <title>Anjalina Vatsa | Author, Fashion Entrepreneur, Model &amp; Actor</title>
   <meta name="description" content="The official world of Anjalina Vatsa — author, creative director, fashion entrepreneur, model and actor. Designer fashion, productions and books." />
@@ -32,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=20261221" />
+  <link rel="stylesheet" href="css/styles.css?v=20261222" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,9 +52,15 @@
       "@type": "Person",
       "@id": "https://anjalinavatsa.com/#person",
       "name": "Anjalina Vatsa",
-      "alternateName": "Anjali",
+      "alternateName": [
+        "Anjali"
+      ],
       "url": "https://anjalinavatsa.com/",
+      "mainEntityOfPage": {
+        "@id": "https://anjalinavatsa.com/about.html#profile"
+      },
       "image": "https://anjalinavatsa.com/assets/av-logo.jpg",
+      "description": "Anjalina Vatsa, also known as Anjali, is an Indian author, creative director, fashion entrepreneur, model and actor based in the Mumbai Metropolitan Region.",
       "jobTitle": [
         "Author",
         "Creative Director",
@@ -61,56 +68,80 @@
         "Model",
         "Actor"
       ],
-      "description": "Author, creative director, fashion entrepreneur, model and actor from the Mumbai Metropolitan Region, India.",
-      "slogan": "Style is an art. Identity is everything.",
-      "mainEntityOfPage": {
-        "@id": "https://anjalinavatsa.com/#webpage"
+      "nationality": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Mumbai Metropolitan Region",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        }
       },
       "knowsAbout": [
-        "Fashion design",
-        "Creative direction",
+        "Fashion",
+        "Creative Direction",
         "Modelling",
         "Acting",
-        "Fashion production",
-        "Education",
-        "Biography writing"
+        "Fashion Entrepreneurship",
+        "Writing and Publishing",
+        "Biography Writing",
+        "Education"
       ],
       "knowsLanguage": [
         "en",
         "hi"
       ],
-      "homeLocation": {
-        "@type": "Place",
-        "name": "Mumbai Metropolitan Region, India"
-      },
       "sameAs": [
         "https://www.instagram.com/anjalinavatsa/"
       ],
       "worksFor": {
         "@id": "https://anjalinavatsa.com/#organization"
       },
-      "owns": [
-        {
-          "@id": "https://anjalinavatsa.com/#fashion-studio"
-        },
-        {
-          "@id": "https://anjalinavatsa.com/#productions"
-        },
-        {
-          "@id": "https://anjalinavatsa.com/#modelling-academy"
-        }
-      ],
       "workExample": [
         {
-          "@id": "https://anjalinavatsa.com/books.html#good-citizens"
+          "@type": "Book",
+          "@id": "https://anjalinavatsa.com/books.html#good-citizens",
+          "name": "Good Citizens: The Lost Art of Learning",
+          "url": "https://anjalinavatsa.com/books.html#good-citizens",
+          "inLanguage": "en",
+          "author": {
+            "@id": "https://anjalinavatsa.com/#person"
+          },
+          "genre": "Education / non-fiction"
         },
         {
-          "@id": "https://anjalinavatsa.com/books.html#ped-ke-niche-aasmaan"
+          "@type": "Book",
+          "@id": "https://anjalinavatsa.com/books.html#ped-ke-niche-aasmaan",
+          "name": "पेड़ के नीचे आसमान",
+          "url": "https://anjalinavatsa.com/books.html#ped-ke-niche-aasmaan",
+          "inLanguage": "hi",
+          "author": {
+            "@id": "https://anjalinavatsa.com/#person"
+          },
+          "genre": "Biography"
         },
         {
-          "@id": "https://anjalinavatsa.com/books.html#fashion-ki-nai-soch"
+          "@type": "Book",
+          "@id": "https://anjalinavatsa.com/books.html#fashion-ki-nai-soch",
+          "name": "फैशन की नई सोच: अभिषेक वशिष्ठ — The King of Concepts",
+          "url": "https://anjalinavatsa.com/books.html#fashion-ki-nai-soch",
+          "inLanguage": "hi",
+          "author": {
+            "@id": "https://anjalinavatsa.com/#person"
+          },
+          "genre": "Biography / fashion"
         }
-      ]
+      ],
+      "subjectOf": {
+        "@type": "WebPage",
+        "@id": "https://anjalinavatsa.com/biography.html#webpage",
+        "url": "https://anjalinavatsa.com/biography.html",
+        "name": "Who Is Anjalina Vatsa? Biography"
+      }
     },
     {
       "@type": "Organization",
@@ -167,7 +198,7 @@
       "@id": "https://anjalinavatsa.com/#fashion-studio",
       "name": "Anjalina Vatsa Fashion Studio",
       "url": "https://anjalinavatsa.com/fashion-studio.html",
-      "description": "Designer collections, apparel, luxury perfumes and accessories, curated for a distinctive lifestyle.",
+      "description": "A fashion venture featuring designer occasionwear, gowns, apparel, perfumes and accessories.",
       "logo": "https://anjalinavatsa.com/assets/av-logo.jpg",
       "parentOrganization": {
         "@id": "https://anjalinavatsa.com/#organization"
@@ -186,8 +217,8 @@
       "@type": "Organization",
       "@id": "https://anjalinavatsa.com/#productions",
       "name": "Anjalina Vatsa Productions",
-      "url": "https://anjalinavatsa.com/portfolio.html",
-      "description": "Modelling, acting, fashion productions, talent development, casting and creative collaborations.",
+      "url": "https://anjalinavatsa.com/ventures.html",
+      "description": "A creative production venture focused on fashion shows, modelling, acting, casting and brand collaborations.",
       "logo": "https://anjalinavatsa.com/assets/logo-gold.png",
       "parentOrganization": {
         "@id": "https://anjalinavatsa.com/#organization"
@@ -200,8 +231,8 @@
       "@type": "EducationalOrganization",
       "@id": "https://anjalinavatsa.com/#modelling-academy",
       "name": "Modelling Academy",
-      "url": "https://anjalinavatsa.com/contact.html?interest=Modelling%20%2F%20Acting",
-      "description": "A platform for aspiring models to develop confidence, runway presence and professional skills.",
+      "url": "https://anjalinavatsa.com/ventures.html#academy",
+      "description": "An initiative focused on developing aspiring models through training in confidence, runway presence and professional skills.",
       "parentOrganization": {
         "@id": "https://anjalinavatsa.com/#organization"
       },
@@ -499,10 +530,10 @@
           <a class="textlink" href="portfolio.html">Explore the portfolio <span aria-hidden="true">→</span></a>
         </div>
         <div class="gallery">
-          <figure class="tile tall reveal"><img src="assets/portfolio-01.jpg" alt="Author and creative" loading="lazy" data-ph="Author & Creative" /><figcaption><small>Creative</small>Author &amp; Creative</figcaption></figure>
-          <figure class="tile reveal"><img src="assets/portfolio-02.jpg" alt="Editorial style" loading="lazy" data-ph="Editorial Style" /><figcaption><small>Editorial</small>Editorial Style</figcaption></figure>
-          <figure class="tile reveal"><img src="assets/portfolio-03.jpg" alt="Professional presence" loading="lazy" data-ph="Professional Presence" /><figcaption><small>Campaign</small>Professional Presence</figcaption></figure>
-          <figure class="tile wide reveal"><img src="assets/portfolio-04.jpg" alt="Fashion direction" loading="lazy" data-ph="Fashion Direction" /><figcaption><small>Creative Direction</small>Fashion Direction</figcaption></figure>
+          <figure class="tile tall reveal"><img src="assets/portfolio-01.jpg" alt="Anjalina Vatsa portfolio — author and creative" loading="lazy" data-ph="Author & Creative" /><figcaption><small>Creative</small>Author &amp; Creative</figcaption></figure>
+          <figure class="tile reveal"><img src="assets/portfolio-02.jpg" alt="Anjalina Vatsa portfolio — editorial style" loading="lazy" data-ph="Editorial Style" /><figcaption><small>Editorial</small>Editorial Style</figcaption></figure>
+          <figure class="tile reveal"><img src="assets/portfolio-03.jpg" alt="Anjalina Vatsa portfolio — professional presence" loading="lazy" data-ph="Professional Presence" /><figcaption><small>Campaign</small>Professional Presence</figcaption></figure>
+          <figure class="tile wide reveal"><img src="assets/portfolio-04.jpg" alt="Anjalina Vatsa portfolio — fashion direction" loading="lazy" data-ph="Fashion Direction" /><figcaption><small>Creative Direction</small>Fashion Direction</figcaption></figure>
         </div>
       </div>
     </section>
@@ -527,7 +558,7 @@
         </div>
         <div class="book-grid">
           <a class="bookcard reveal" href="books.html#good-citizens">
-            <div class="bookcover"><img src="assets/book-good-citizens.jpg" alt="Good Citizens book cover" width="600" height="800" loading="lazy" data-ph="Good Citizens" /></div>
+            <div class="bookcover"><img src="assets/book-good-citizens.jpg" alt="Good Citizens: The Lost Art of Learning by Anjalina Vatsa — book cover" width="600" height="800" loading="lazy" data-ph="Good Citizens" /></div>
             <div class="bookinfo">
               <h3>Good Citizens</h3>
               <p><em>The Lost Art of Learning — Restoring Wisdom to Modern Education.</em></p>
@@ -535,7 +566,7 @@
             </div>
           </a>
           <a class="bookcard reveal" href="books.html#ped-ke-niche-aasmaan">
-            <div class="bookcover"><img src="assets/book-ped-ke-niche-aasmaan.jpg" alt="पेड़ के नीचे आसमान book cover" width="600" height="800" loading="lazy" data-ph="पेड़ के नीचे आसमान" /></div>
+            <div class="bookcover"><img src="assets/book-ped-ke-niche-aasmaan.jpg" alt="पेड़ के नीचे आसमान by Anjalina Vatsa — book cover" width="600" height="800" loading="lazy" data-ph="पेड़ के नीचे आसमान" /></div>
             <div class="bookinfo">
               <h3>पेड़ के नीचे आसमान</h3>
               <p>एक जीवन, अनेक संघर्ष; एक संकल्प, अनगिनत सेवाएँ।</p>
@@ -543,7 +574,7 @@
             </div>
           </a>
           <a class="bookcard reveal" href="books.html#fashion-ki-nai-soch">
-            <div class="bookcover"><img src="assets/book-fashion-ki-nai-soch.jpg" alt="फैशन की नई सोच book cover" width="600" height="800" loading="lazy" data-ph="फैशन की नई सोच" /></div>
+            <div class="bookcover"><img src="assets/book-fashion-ki-nai-soch.jpg" alt="फैशन की नई सोच: अभिषेक वशिष्ठ by Anjalina Vatsa — book cover" width="600" height="800" loading="lazy" data-ph="फैशन की नई सोच" /></div>
             <div class="bookinfo">
               <h3>फैशन की नई सोच</h3>
               <p><em>Abhishek Vashisht — The King of Concepts.</em></p>
@@ -611,7 +642,7 @@
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
-        <div class="footer-links"><a href="/">Home</a><a href="about.html">About</a><a href="ventures.html">Ventures</a><a href="fashion-studio.html">Fashion Studio</a></div>
+        <div class="footer-links"><a href="/">Home</a><a href="about.html">About</a><a href="biography.html">Biography</a><a href="ventures.html">Ventures</a><a href="fashion-studio.html">Fashion Studio</a></div>
       </div>
       <div class="footer-col">
         <h4>Discover</h4>
@@ -633,7 +664,7 @@
     <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.9.9a4 4 0 0 1-2-2l.9-.9-1-2L9 8.5Z"/></svg>
   </a>
 
-  <script src="js/products.js?v=20261208"></script>
-  <script src="js/app.js?v=20261208"></script>
+  <script src="js/products.js?v=20261222"></script>
+  <script src="js/app.js?v=20261222"></script>
 </body>
 </html>

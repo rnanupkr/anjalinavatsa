@@ -14,12 +14,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
+import entity as E  # noqa: E402
 import qa_content as C  # noqa: E402
+import site_chrome as chrome  # noqa: E402
 
 SITE = "https://anjalinavatsa.com"
 URL = SITE + "/fashion-qa.html"
-OG_IMG = SITE + "/assets/og-image.jpg"
-VERSION = "20261221"
+OG_IMG = chrome.OG_IMG
 
 
 def plain(paragraphs):
@@ -54,16 +55,7 @@ def build_schema():
             "name": "Anjalina Vatsa",
             "inLanguage": "en-IN",
         },
-        {
-            "@type": "Person",
-            "@id": SITE + "/#person",
-            "name": "Anjalina Vatsa",
-            "alternateName": "Anjali",
-            "url": SITE + "/",
-            "image": SITE + "/assets/av-logo.jpg",
-            "jobTitle": ["Author", "Creative Director", "Fashion Entrepreneur", "Model", "Actor"],
-            "sameAs": ["https://www.instagram.com/anjalinavatsa/"],
-        },
+        E.person_node(),
         {
             "@type": ["WebPage", "FAQPage"],
             "@id": URL + "#webpage",
@@ -142,129 +134,17 @@ QUOTE = """
     </section>
 """
 
-HEAD = """<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title}</title>
-  <meta name="description" content="{desc}" />
-  <link rel="canonical" href="{url}" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="author" content="Anjalina Vatsa" />
-  <meta name="theme-color" content="#0f0e0c" />
-  <meta property="og:site_name" content="Anjalina Vatsa" />
-  <meta property="og:locale" content="en_IN" />
-  <meta property="og:type" content="article" />
-  <meta property="og:url" content="{url}" />
-  <meta property="og:title" content="{title}" />
-  <meta property="og:description" content="{desc}" />
-  <meta property="og:image" content="{og}" />
-  <meta property="og:image:secure_url" content="{og}" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Anjalina Vatsa — Style is an art. Identity is everything." />
-  <meta property="article:published_time" content="{pub}" />
-  <meta property="article:modified_time" content="{mod}" />
-  <meta property="article:author" content="Anjalina Vatsa" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{title}" />
-  <meta name="twitter:description" content="{desc}" />
-  <meta name="twitter:image" content="{og}" />
-  <meta name="twitter:image:alt" content="Anjalina Vatsa — Style is an art. Identity is everything." />
-  <link rel="icon" type="image/png" href="/assets/favicon.png" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v={ver}" />
-  <script type="application/ld+json">
-{schema}
-  </script>
-</head>
-"""
-
-HEADER = """<body>
-
-  <!-- ============ HEADER ============ -->
-  <header class="site-header" id="siteHeader">
-    <div class="nav">
-      <a class="brandmark" href="/" aria-label="Anjalina Vatsa — home">
-        <img src="assets/av-logo-sm.jpg" alt="Anjalina Vatsa emblem" width="50" height="50" />
-        <span class="brandname">ANJALINA VATSA<small>THE OFFICIAL WORLD</small></span>
-      </a>
-      <nav id="mainNav" aria-label="Main">
-        <a href="/">Home</a>
-        <a href="about.html">About</a>
-        <a href="ventures.html">Ventures</a>
-        <a href="fashion-studio.html">Fashion Studio</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="books.html">Books</a>
-        <a href="fashion-qa.html" class="active" aria-current="page">Fashion Q&amp;A</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <button class="bag-btn" id="openBag" type="button" aria-label="Open enquiry bag">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
-          <span>Bag</span><b id="bagCount">0</b>
-        </button>
-        <a class="btn btn-gold btn-sm collab" href="contact.html">Collaborate</a>
-        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
-"""
-
-FOOTER = """
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <img class="emblem" src="assets/av-logo-sm.jpg" alt="Anjalina Vatsa emblem" width="96" height="96" loading="lazy" />
-        <p>Style is an art. Identity is everything.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <div class="footer-links"><a href="/">Home</a><a href="about.html">About</a><a href="ventures.html">Ventures</a><a href="fashion-studio.html">Fashion Studio</a></div>
-      </div>
-      <div class="footer-col">
-        <h4>Discover</h4>
-        <div class="footer-links"><a href="portfolio.html">Portfolio</a><a href="books.html">Books</a><a href="fashion-qa.html">Fashion Q&amp;A</a><a href="contact.html">Contact</a></div>
-      </div>
-      <div class="footer-col">
-        <h4>Connect</h4>
-        <div class="footer-links">
-          <a href="https://wa.me/919136475015" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://www.instagram.com/anjalinavatsa/" target="_blank" rel="noopener">Instagram</a>
-          <a href="#top" id="toTop">Back to top ↑</a>
-        </div>
-      </div>
-    </div>
-    <div class="copyright">© <span id="year"></span> ANJALINA VATSA. ALL RIGHTS RESERVED. &nbsp;·&nbsp; FASHION · ENTERTAINMENT · CREATIVITY · LIFESTYLE</div>
-  </footer>
-
-  <a class="wa-float" href="https://wa.me/919136475015" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.9.9a4 4 0 0 1-2-2l.9-.9-1-2L9 8.5Z"/></svg>
-  </a>
-
-  <script src="js/products.js?v={ver}"></script>
-  <script src="js/app.js?v={ver}"></script>
-</body>
-</html>
-"""
-
-
 def main():
     total = sum(len(s["items"]) for s in C.SECTIONS)
     myths = sum(1 for s in C.SECTIONS for i in s["items"] if i.get("myth"))
 
-    head = HEAD.format(
-        title=C.PAGE["title"], desc=attr(C.PAGE["description"]), url=URL, og=OG_IMG,
-        pub=C.PAGE["published"], mod=C.PAGE["modified"], ver=VERSION, schema=build_schema(),
-    )
+    extra = (
+        '  <meta property="article:published_time" content="%s" />\n'
+        '  <meta property="article:modified_time" content="%s" />\n'
+        '  <meta property="article:author" content="Anjalina Vatsa" />\n'
+    ) % (C.PAGE["published"], C.PAGE["modified"])
+    head = chrome.head(C.PAGE["title"], attr(C.PAGE["description"]), URL, build_schema(),
+                       og_type="article", extra_meta=extra, devanagari=True)
 
     toc = "\n".join(
         '          <li><a href="#%s"%s><span>%s</span><small>%d Q&amp;A</small></a></li>'
@@ -352,7 +232,7 @@ def main():
   </main>
 """ % chips
 
-    out = head + HEADER + hero + "".join(body) + related + FOOTER.replace("{ver}", VERSION)
+    out = head + chrome.header("fashion-qa.html") + hero + "".join(body) + related + chrome.footer()
     path = os.path.join(ROOT, "fashion-qa.html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(out)
