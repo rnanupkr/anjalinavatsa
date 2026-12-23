@@ -1,0 +1,19 @@
+c6d6705040594cbea3d569deb1af07ca.txt
+  s_1d4205926d5a1a::t_d9aaac8fa3781a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b924675665577b23361df405df0b18d71c3aa7b3",
+  "prompts": {},
+  "sessions": {
+    "s_1d4205926d5a1a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "271e5f5b-2009-4142-a9d0-39893ae25009",
+        "model": "unknown"
+      },
+      "human_author": "Anup <rn.anupkr@gmail.com>"
+    }
+  }
+}
