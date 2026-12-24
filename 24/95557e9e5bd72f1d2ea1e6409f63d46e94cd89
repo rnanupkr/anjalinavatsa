@@ -1,0 +1,39 @@
+ventures.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 343
+about.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 407
+books.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 371
+portfolio.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 373
+fashion-studio.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 317
+contact.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 246-247,365
+404.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 84
+fashion-qa.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 1867
+biography.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 606
+index.html
+  s_e1601d15e228a7::t_7c36d1b1af4107 654
+tools/site_chrome.py
+  s_e1601d15e228a7::t_7c36d1b1af4107 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2495557e9e5bd72f1d2ea1e6409f63d46e94cd89",
+  "prompts": {},
+  "sessions": {
+    "s_e1601d15e228a7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0ad96490-71b1-40ea-a237-3531058d76bd",
+        "model": "auto-smart"
+      },
+      "human_author": "Anup <rn.anupkr@gmail.com>"
+    }
+  }
+}
